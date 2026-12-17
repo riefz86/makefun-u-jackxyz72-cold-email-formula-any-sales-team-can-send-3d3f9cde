@@ -8,9 +8,9 @@ ENTRY = """SUBJECTS:
 EMAIL:
 Hi {{first_name}} - saw {{company}} just {{trigger: hired / launched / expanded}}, so {{pain_point}} is probably landing on your team right about now.
 
-We help {{similar_companies}} get {{result}} with {{product}} in {{timeframe}}, without {{usual_cost_or_hassle}}.
+We help {{similar_companies}} get {{result}} with {{product}} in {{timeframe}}, without {{usual_cost_or_hassle}} - e.g. {{customer}}: {{metric}} in {{weeks}} weeks.
 
-Open to a 12-minute look on Thursday? If it is not relevant, reply "no" and I will close the loop.
+Open to 12 minutes Thursday 10:30 or 14:00? If not relevant, reply "no" and I'll close the loop.
 
 - {{your_name}}
 
